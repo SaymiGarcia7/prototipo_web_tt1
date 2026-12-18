@@ -1495,7 +1495,6 @@ setInterval(
 
 
 
-// Iniciamos el servidor.
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`API disponible en el puerto ${PORT}`);
 });
