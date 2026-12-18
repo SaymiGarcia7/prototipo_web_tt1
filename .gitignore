@@ -1,0 +1,15 @@
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Dependencias
+node_modules/
+
+server/node_modules/
+
+# Archivos de compilación
+dist/
+
+.vs/

@@ -1,0 +1,5 @@
+
+idFuente,idParametro,valor,unidad,latitud,longitud,fechaHora
+1,1,7.8,sin_unidad,19.4326,-99.1332,2026-12-14T01:00:00Z
+2,2,24.5,NTU,19.4048,-99.1195,2026-12-14T01:10:00Z
+1,1,-5,sin_unidad,19.4326,-99.1332,2026-12-14T01:20:00Z

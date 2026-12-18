@@ -1,0 +1,30 @@
+
+[
+  {
+    "idFuente": 1,
+    "idParametro": 1,
+    "valor": 7.4,
+    "unidad": "sin_unidad",
+    "latitud": 19.4326,
+    "longitud": -99.1332,
+    "fechaHora": "2026-12-14T03:00:00Z"
+  },
+  {
+    "idFuente": 2,
+    "idParametro": 2,
+    "valor": 23.8,
+    "unidad": "NTU",
+    "latitud": 19.4048,
+    "longitud": -99.1195,
+    "fechaHora": "2026-12-14T03:10:00Z"
+  },
+  {
+    "idFuente": 1,
+    "idParametro": 1,
+    "valor": -4,
+    "unidad": "sin_unidad",
+    "latitud": 19.4326,
+    "longitud": -99.1332,
+    "fechaHora": "2026-12-14T03:20:00Z"
+  }
+]
