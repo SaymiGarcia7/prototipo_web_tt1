@@ -352,7 +352,7 @@ useEffect(() => {
     try {
       // Solicitamos las alertas a nuestra API Express.
       const respuesta = await fetch(
-        'http://localhost:3000/api/alertas'
+        '${import.meta.env.VITE_API_URL}/api/alertas'
       );
 
       // Comprobamos que el servidor responda correctamente.
@@ -530,7 +530,7 @@ setResultadoAnalisisManual(resultado.analisis || null);
 
 // Consultamos nuevamente las alertas generadas por el backend.
 const consultaAlertas = await fetch(
-  'http://localhost:3000/api/alertas'
+  '${import.meta.env.VITE_API_URL}/api/alertas'
 );
 
 // Actualizamos las alertas almacenadas en React.
