@@ -24,11 +24,7 @@ Avance demostrable de **frontend**, basado en los seis bloques de análisis y di
 - Carga ilustrativa de archivos `.json` o `.csv` con comprobación básica en el navegador.
 - Alertas de ejemplo y perfil de demostración.
 
-## Qué NO está implementado
-- API REST, Express, PostgreSQL, JWT, recepción del ESP32, validación completa de backend ni motor real de alertas.
-- La carga de archivos no guarda datos en un servidor y su lector CSV es básico (no soporta correctamente todos los casos de comillas/comas escapadas).
-- Los puntos del mapa son ubicaciones **ilustrativas de prueba**, no estaciones reales.
-- Los valores simulados y los rangos no deben interpretarse como evaluación normativa de calidad del agua.
+
 
 ## Ruta de desarrollo (próximo paso)
 Crear `server/` con Express, endpoint `POST /api/mediciones` y `GET /api/mediciones`; conectar PostgreSQL y reemplazar los arreglos simulados del frontend con respuestas reales de la API.
